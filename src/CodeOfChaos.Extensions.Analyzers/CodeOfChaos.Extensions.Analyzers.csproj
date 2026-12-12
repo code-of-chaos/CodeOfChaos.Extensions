@@ -31,7 +31,6 @@
         <PackageReference Include="Microsoft.CodeAnalysis.CSharp">
             <PrivateAssets>all</PrivateAssets>
         </PackageReference>
-        <PackageReference Include="System.Text.Json" />
     </ItemGroup>
 
     <ItemGroup>

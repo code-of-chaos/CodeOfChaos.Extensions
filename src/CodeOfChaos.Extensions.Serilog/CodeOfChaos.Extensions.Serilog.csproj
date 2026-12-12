@@ -12,6 +12,5 @@
         <PackageReference Include="Serilog" />
         <PackageReference Include="Serilog.Sinks.Async" />
         <PackageReference Include="Serilog.Sinks.Console" />
-        <PackageReference Include="System.Text.Json" />
     </ItemGroup>
 </Project>
