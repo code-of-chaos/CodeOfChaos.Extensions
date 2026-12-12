@@ -4,7 +4,7 @@
 
 ## Prerequisites
 
-- [.NET SDK 11.0.100](https://dotnet.microsoft.com/download) (pinned in `global.json`; required to build)
+- [.NET SDK 11](https://dotnet.microsoft.com/download) (pinned in `global.json`; required to build)
 - .NET 10 SDK/runtime (the test suite also runs against `net10.0`, so the 10.0 runtime must be installed alongside the 11.0 runtime)
 
 Supported target frameworks for the shipped libraries and tests: `net10.0` (LTS) and `net11.0` (STS).
