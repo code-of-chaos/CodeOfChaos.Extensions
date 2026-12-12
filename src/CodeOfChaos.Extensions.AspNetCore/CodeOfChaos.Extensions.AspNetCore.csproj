@@ -11,6 +11,8 @@
         <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
         <PackageReference Include="Serilog" />
         <PackageReference Include="Serilog.AspNetCore" />
+        <!-- Direct reference needed to override transitive System.Text.Json 11.0.0 (vulnerable, NU1903) -->
+        <PackageReference Include="System.Text.Json" />
     </ItemGroup>
 
     <ItemGroup>
